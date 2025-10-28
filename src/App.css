@@ -1,14 +1,78 @@
-.background {
-    background-image: linear-gradient(270deg, #1b1429, #140f23);
-min-height: 100vh; /* Ensures the background covers the full viewport height */
-    }
+.yo {
+  background: linear-gradient(135deg, #f5f7fa, #c3cfe2);
+  min-height: 100vh;   /* ensures it covers at least the whole screen */
+  display: flex;
+  flex-direction: column;
+}
+body, html {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, #f5f7fa, #c3cfe2); /* same as site background */
+}
+.pro {
+  min-height: 100vh; /* fills the viewport */
+  background: linear-gradient(135deg, #f5f7fa, #c3cfe2);
+}
+
+
+.light-mode {
+  background-color: white;
+  color: black;
+  min-height: 100vh; /* ensures full page height */
+  transition: all 0.3s ease;
+}
+
+.dark-mode {
+  background-color: #121212;
+  color: white;
+  min-height: 100vh;
+  transition: all 0.3s ease;
+}
+
+.button {
+  padding: 8px 16px;
+  margin: 5px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+
+.skill-logo{
+  width: 40px;
+  object-fit: contain;
+  margin-right: 15px;
+}
+.d{
+  background: linear-gradient(135deg, #f5f7fa, #c3cfe2);
+  
+}
+
+
+.button {
+  padding: 15px 30px;      /* bigger height and width */
+  font-size: 1.2rem;       /* larger text */
+  font-weight: bold;       /* optional, makes text bolder */
+  border-radius: 8px;      /* slightly rounded corners */
+  color: black;
+  border: none;            /* remove default border */
+  cursor: pointer;         /* hand cursor on hover */
+  transition: background 0.3s ease; /* smooth hover effect */
+}
+
+.button:hover {
+  background-color: #4f3efb; /* change color on hover */
+}
+
+
 .Top-Bar {
   display: flex;              /* Makes children align horizontally */
   justify-content: flex-end;  /* Pushes items to the right side */
   align-items: center;        /* Vertically centers items */
   gap: 20px;                  /* Space between each item (20px) */
   padding: 10px 20px;         /* Space inside: 10px top/bottom, 20px left/right */
-  background-color: white;
+  background: linear-gradient(135deg, #f5f7fa, #c3cfe2);
+  
 }
 
 .Top-Bar img {
@@ -61,23 +125,28 @@ header {
   margin: 0;            /* Removes default margin */
   font-size: 3rem;      /* 3 times the base font size (usually 48px) */
   font-weight: 500; 
-  color: #c770f0;    /* Medium bold */
+  color: black;    /* Medium bold */
 }
 
 .header-text h2 {
   margin: 0;            /* Removes default margin */
   font-size: 1.8rem;    /* 1.8 times base font (usually ~29px) */
   font-weight: 400; 
-  color: #c770f0;    /* Normal weight */
+  color:black;    /* Normal weight */
 }
 
 .header-text h3 {
   margin: 0;            /* Removes default margin */
   font-size: 1.1rem;    /* 1.1 times base font (usually ~18px) */
   font-weight: 300;     /* Light weight */
-  color: #c770f0;          /* Dark gray color */
+  color:black;          /* Dark gray color */
 }
 
+.about-text{
+  font-size: 1.2rem;       /* Makes text larger for readability */
+  line-height: 1.6;        /* Space between lines */
+  color: black;             /* Dark gray text */
+}
 .wow {
   background-color: transparent;
   display: flex;             /* Makes links align horizontally */
@@ -108,6 +177,8 @@ header {
 }
 
 .projects-container {
+  background: linear-gradient(135deg, #f5f7fa, #c3cfe2);
+
   display: flex;           /* Makes the project cards align horizontally in a row */
   gap: 20px;               /* Adds 20px space between each project card */
   max-width: 1200px;       /* Container won't exceed 1200px wide */
@@ -120,64 +191,31 @@ header {
   border-radius: 5px;      /* Rounds the corners of each card slightly */
   flex: 1;                 /* Each card takes equal width within the container */
   padding: 20px;
-    background-color: rgb(153, 19, 128); /* Sets background color */
+  background: linear-gradient(135deg, #f5f7fa, #c3cfe2);
            /* Adds space inside each card (between border and content) */
 } 
-
-.contacts-card {
-  display: flex;           /* Makes the project cards align horizontally in a row */
-  gap: 20px;               /* Adds 20px space between each project card */
-  max-width: 1200px;       /* Container won't exceed 1200px wide */
-  margin: 0 auto;          /* Centers the container horizontally on the page */
-  padding: 20px;           /* Adds 20px space inside the container */
-}
-.contact-card {
-  background-color: rgb(153, 19, 128); /* Sets background color */
-  flex: 1;                 /* Each card takes equal width within the container */
-  border: 2px solid black; /* Adds a solid black border around each card */
-  padding: 20px;           /* Adds space inside each card (between border and content) */
-  border-radius: 5px;      /* Rounds the corners of each card slightly */
-
-}
-
-.contact-card p {
-  margin: 10px 0; 
-  color:#c770f0;         /* Adds vertical space between paragraphs */
-}
 
 
 
 .about-section {
-  max-width: 1200px;      /* Section won't exceed 1200px wide */
-  margin: 0 auto;         /* Centers the section horizontally */
-  padding: 60px 20px;     /* Space inside: 60px top/bottom, 20px left/right */
+  background: linear-gradient(135deg, #f5f7fa, #c3cfe2);
+  min-height: 100vh;  
+  display: flex;
+  flex-direction: column;
 }
-
-.about-section h1 {
-  font-size: 2.5rem;      /* Large heading size */
-  margin-bottom: 40px;    /* Space below the heading */
-  text-align: left;       /* Aligns text to the left */
-}
-.about-container {
-  display: flex;           /* Arrange image + text horizontally */
-  gap: 50px;               /* Space between image and text */
-  align-items: center;     /* Vertically center image with text */
-}
-
 
 .about-text {
-  flex: 1;                 /* Take up remaining horizontal space */
+                /* Take up remaining horizontal space */
   display: flex;           /* Use flexbox inside for vertical layout */
   flex-direction: column;  /* Stack paragraphs vertically */
-  gap: 15px;               /* Space between paragraphs */
+  gap: 5px;
+  font-size: 20px;               /* Space between paragraphs */
 }
 
-.about-text p {
-  font-size: 2.0rem;       /* Makes text larger for readability */
-  line-height: 1.6;        /* Space between lines */
-  color: #c770f0;             /* Dark gray text */
-  margin: 0;               /* Remove default paragraph margin */
-  margin-top: 20px;        /* Space above paragraph */
+.skills {
+  font-size: 18px;         /* Slightly smaller font for skills list */
+  margin-left: 20px;  
+  color: red;     /* Indent skills list for better readability */
 }
 
 .about-image {
@@ -201,3 +239,50 @@ header {
   display: block;       
 }
 
+
+.resume-page {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+.resume-header {
+  padding: 20px;
+  text-align: center;
+  background-color: #f8f9fa;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.download-button {
+  padding: 10px 20px;
+  background-color: #6b5bfa;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  margin-top: 10px;
+  display: inline-block;
+  transition: background 0.3s ease;
+}
+
+.download-button:hover {
+  background-color: #4f3efb;
+}
+
+.resume-iframe {
+  border: none;
+  flex: 1;
+}
+
+.About-container{
+  font-size: 20px;
+  font-style: italic;
+  margin-top: 100px;
+  padding: 100px;
+}
+
+.zaid {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  margin-top: -30px;
+ }
